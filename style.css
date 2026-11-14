@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Comforter&display=swap');
+
+body{
+    background-image:linear-gradient(to right, #15aca3, #087db2);
+}
+
+.logo{
+    width:30%;
+}
+
+.container {
+    background-color: white;
+    width:70%;
+    margin:50px auto 0;
+    padding:20px;
+    border: 3px solid brown;
+}
+.wlcm{
+margin-bottom: 0px;
+  font-family: "George", cursive;
+  font-weight: 900;
+  font-style: normal;
+
+}
+.code {
+    margin-top: -0.5px
+}
+.btn{
+    margin:15px 0 100px;
+    background-color:#0ea4a4;
+    color:white;
+    border:none;
+    padding: 7px 12px;
+    font-family: "Bodoni Moda", serif;
+    font-weight:bolder;
+}
+.note{
+    font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  width:90%;
+}
+.cta {
+    border-bottom:2px solid #0ea4a4;
+    
+}
